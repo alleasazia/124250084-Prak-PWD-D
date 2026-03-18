@@ -1,0 +1,19 @@
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("../assets/hero.jpg") center/cover no-repeat;
+}
+
+.floating-card {
+  margin-top: -60px;
+  border-radius: 15px;
+}
+
+.overlay-card {
+  width: 350px;
+  position: absolute;
+  top: 50%;
+  right: 10%;
+  transform: translateY(-50%);
+  border-radius: 15px;
+}
